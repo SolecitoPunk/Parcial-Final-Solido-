@@ -1,6 +1,17 @@
 # Bloch · app de estudio para el parcial de Estado Sólido
 
-App estilo Duolingo basada en las 11 presentaciones del repositorio. No necesita instalación ni servidor: abre `index.html` en el navegador. El progreso se guarda en el navegador (localStorage).
+App estilo Duolingo basada en las 11 presentaciones del repositorio. No necesita instalación, servidor ni internet. El progreso se guarda en el navegador (localStorage).
+
+## Cómo abrirla
+
+- **Un solo archivo:** `Bloch_EstadoSolido.html` trae todo incrustado (estilos, animaciones y preguntas). Se puede copiar, enviar por chat o abrir desde el celular sin la carpeta `css/` ni `js/`.
+- **Versión por módulos:** `index.html` carga los archivos de `css/` y `js/`; es la cómoda para editar.
+
+Después de editar algo en `css/` o `js/`, regenera el archivo único con:
+
+```
+python3 build.py
+```
 
 ## Qué tiene
 
